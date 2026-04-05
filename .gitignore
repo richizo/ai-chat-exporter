@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# uv / venv
+.venv/
+.uv/
+
+# Exports — não versionar dados pessoais!
+perplexity_export/
+grok_export/
+chatgpt_export/
+*_export/
+checkpoint.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+# Env
+.env
+.env.*
+!.env.example
