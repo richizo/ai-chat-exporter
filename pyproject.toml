@@ -20,7 +20,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.0.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.23.0",
     "ruff>=0.4.0",
 ]
@@ -39,7 +39,7 @@ packages = ["src/ai_chat_exporter"]
 # ── uv ────────────────────────────────────────────────────────────────────────
 [tool.uv]
 dev-dependencies = [
-    "pytest>=8.0.0",
+    "pytest>=9.0.3",
     "pytest-asyncio>=0.23.0",
     "ruff>=0.4.0",
 ]
